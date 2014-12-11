@@ -20,9 +20,4 @@
 
 ####Get the values from some other source 
 
-    function foo () 
-    {
-        $bar = $this->assets->get('bar');
-    
-        // ...
-    }
+    $bar = $this->assets->get('bar');
