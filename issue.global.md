@@ -1,8 +1,8 @@
 #Global variables
 
-    function foo () 
+    function query ($sql) 
     {
-        global $bar;
+        global $dbh;
     
         // ...
     }
@@ -15,10 +15,22 @@
 
 ##Possible solutions
 
-####Pass the variable as an argument to your function.
+####Pass the variable as an argument to your function
 
-    function foo ($bar)  
+    function query ($sql, $dbh)  
 
-####Get the values from some other source 
+####Pass the variable as property of your class
 
-    $bar = $this->assets->get('bar');
+    public function __construct ($dbh)
+    {
+        $this->dbh = $dbh;
+    }
+    
+    public function query ($sql) 
+    {
+        // refer to $this->dbh
+    }    
+
+####Get the values from some other source
+
+    $dbh = $this->database->getHandler();
