@@ -31,6 +31,6 @@
         // refer to $this->dbh
     }    
 
-####Get the values from some other source
+####Get it from some other source
 
     $dbh = $this->database->getHandler();
