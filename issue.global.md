@@ -10,7 +10,7 @@
 ##Why is this a testing issue?
 
 * Global variables can be changed outside of the scope of your function, so its behaviour is unpredictable in a running environment.
-* Unit-tests should test isolated units. Global scope does not fit into that.
+* Unit-tests should only test units in isolation. Having external (global) dependencies breaks that rule.
 
 ##Possible solutions
 
