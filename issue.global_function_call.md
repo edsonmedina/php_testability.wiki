@@ -27,11 +27,3 @@
         // ...
     }
 
-####Pass the function as a callable argument
-
-    public function foo ($bar, callable $validate) 
-    {
-        $bar = $validate($bar);
-
-        // ...
-    }
