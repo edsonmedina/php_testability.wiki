@@ -1,9 +1,17 @@
 #Global function call
 
-    public function foo ($bar) 
+    class foo
     {
-        $bar = validate($bar);
+        public function bar ($x) 
+        {
+            $x = validate($x);
+    
+            // ...
+        }
+    }
 
+    function validate ($x)
+    {
         // ...
     }
 
@@ -15,15 +23,18 @@
 
 ####Write the function as a method
 
-    public function foo ($bar) 
+    class foo
     {
-        $bar = $this->validate($bar);
+        public function bar ($x) 
+        {
+            $x = $this->validate($x);
+    
+            // ...
+        }
 
-        // ...
-    }
-
-    public function validate ($val)
-    {
-        // ...
+        public function validate ($val)
+        {
+            // ...
+        }
     }
 
