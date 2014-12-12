@@ -14,17 +14,17 @@
 
 Pretty self-explanatory. If a method calls `exit()` or `die()` the execution stops immediately and the test doesn't run.
 
-##Possible solutions
+##Possible refactorings
 
-####Don't do it
+####Don't use it
 
-Simple.
+Use conditionals instead. If the conditions are not met, nothing happens and the script ends normally.
 
-####Maybe use exceptions instead?
+####Use exceptions instead
 
      throw new Exception ('Fatal error');
 
-####If you *really* need an exit
+####If you *really* need to use exit()
 
 Write a wrapper method.
 
