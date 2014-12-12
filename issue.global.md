@@ -2,9 +2,8 @@
 
     function query ($sql) 
     {
-        global $dbh;
-    
-        // ...
+        global $db;
+        return $db->doQuery ($sql);
     }
 
 ##Why is this a testing issue?
@@ -17,20 +16,23 @@
 
 ####Pass the variable as an argument to your function
 
-    function query ($sql, $dbh)  
+    function query ($sql, $db)  
 
-####Pass the variable as property of your class
+####Pass the variable as a property (if you're dealing with a class)
 
-    public function __construct ($dbh)
+    class foo
     {
-        $this->dbh = $dbh;
-    }
+        public function __construct ($db)
+        {
+            $this->db = $db;
+        }
     
-    public function query ($sql) 
-    {
-        // refer to $this->dbh
-    }    
+        public function query ($sql) 
+        {
+            return $this->db->doQuery ($sql);
+        }
+    }
 
 ####Get it from some other source
 
-    $dbh = $this->database->getHandler();
+    $db = $this->dbFactory->getInstance();
