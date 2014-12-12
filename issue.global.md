@@ -12,7 +12,7 @@
 * It would force your test to set globals, which could then affect subsequent tests that depend on the same globals.
 * Unit-tests should only test units in isolation. Having external (global) dependencies breaks that rule.
 
-##Possible solutions
+##Possible refactorings
 
 ####Pass the variable as an argument to your function
 
