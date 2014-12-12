@@ -22,7 +22,6 @@
         // ...
     }
 
-    // this method can be easily mocked
     public function validate ($val)
     {
         // ...
