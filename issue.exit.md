@@ -20,7 +20,11 @@ Pretty self-explanatory. If a method calls `exit()` or `die()` the execution sto
 
 Simple.
 
-####If you really need it
+####Maybe use exceptions instead?
+
+     throw new Exception ('Fatal error');
+
+####If you *really* need an exit
 
 Write a wrapper method.
 
@@ -39,3 +43,4 @@ Write a wrapper method.
             exit ($code);
         }
     }
+
