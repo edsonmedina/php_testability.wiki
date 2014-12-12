@@ -17,9 +17,9 @@
 
 ##Why is this a testing issue?
 
-* Unit-tests should only test units in isolation. You can't replace global functions, so you have no way of doing that. 
+Global function calls can't be replaced in run-time, so there's no way of testing the code in isolation.
 
-##Possible solutions
+##Possible refactorings
 
 ####Write the function as a method
 
