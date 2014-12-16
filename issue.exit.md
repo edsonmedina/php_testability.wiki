@@ -37,9 +37,12 @@ Write a wrapper method.
             $this->exitApp();
         }
       
-        // this method will be untestable
         public function exitApp ($code);
         {
+            // this method will be untestable, but
+            // it can be mocked to test other methods
+            // that depend on it
+    
             exit ($code);
         }
     }
