@@ -11,5 +11,4 @@
 * [Empty Catch](issue.empty_catch)
 * [Code On Global Space](issue.code_on_global_space)
 * [Protected Method](issue.protected_method)
-* [Protected Method](issue.protected_method)
 * [Static variable](issue.static_var)
