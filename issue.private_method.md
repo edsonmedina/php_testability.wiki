@@ -17,7 +17,7 @@ Private methods are a source of headaches when it comes to testing.
 While you can test them using [Reflection](http://stackoverflow.com/a/7091349/465738), this technique doesn't work if you're trying to test a private method of an abstract class.
 
 #####You can't mock them
-So there's no way to unit test (in isolation) methods depend on it.
+So there's no way to unit test (in isolation) methods that depend on it.
 
 
 ##Possible refactorings
