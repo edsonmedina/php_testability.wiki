@@ -10,13 +10,14 @@
 
 ##Why is this a testing issue?
 
-Private classes are a source of headaches when it comes to testing.
+Private methods are a source of headaches when it comes to testing.
 
-You can't test them directly. 
+######You can't test them directly. 
 
 While you can test them using [Reflection](http://stackoverflow.com/a/7091349/465738), this technique doesn't work if you're trying to test a private method of an abstract class.
 
-Also, you can't mock a private method when you're testing methods that depend on it.
+######You can't mock them
+So there's no way to unit test (in isolation) methods depend on it.
 
 
 ##Possible refactorings
