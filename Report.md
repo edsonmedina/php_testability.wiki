@@ -12,3 +12,4 @@
 * [Code On Global Space](issue.code_on_global_space)
 * [Protected Method](issue.protected_method)
 * [Static variable](issue.static_var)
+* [Final method](issue.final_method)
