@@ -24,7 +24,7 @@ So there's no way to unit test (in isolation) methods that depend on it.
 
 ####Consider 'protected' instead
 
-Protected methods can be mocked.
+Protected methods can be mocked (but not tested directly).
 
 ####Refactor
 
