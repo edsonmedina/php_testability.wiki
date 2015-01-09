@@ -24,9 +24,9 @@
 
 ####Constructor injection
 
-    function __construct () 
+    function __construct (Foo $foo) 
     {
-        $this->foo = new Foo();
+        $this->foo = $foo;
     }
      
     function blah () 
