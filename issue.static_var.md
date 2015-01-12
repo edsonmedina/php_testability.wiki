@@ -17,12 +17,13 @@ While useful sometimes (ie: caching or singletons), the value of static variable
 
 And lose the caching feature.
 
-####Externalize the resource
+####Extract the resource and pass it as a parameter
 
-    function foo($cache) 
+Deal with the cache outside of the method.
+
+    function foo ($cache) 
     {
         // ...
       
-        $cache = 'bar';
         return $cache;
     }
