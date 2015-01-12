@@ -13,25 +13,32 @@
 
 ##Possible refactorings
 
-####Pass the variable as an argument to your function
+While you'll still need to access it's value somewhere, you should ideally encapsulate it in a class (thus having just one single place with direct access) instead of having several accesses spread throughout the code.
 
-    function foo ($bar)  
+####Write a wrapper class
 
-####Pass the variable as a property (if you're dealing with a class)
-
-    class foo
+    class Request
     {
-        public function __construct ($bar)
+        public function getParam ($name)
         {
-            $this->bar = $bar;
+            return $_POST[$name];
+        }
+    }
+     
+    class Foo
+    {
+        private $request;
+     
+        public function __construct (Request $request)
+        {
+            $this->request = $request;
         }
     
         public function foo ($bar) 
         {
-            echo $this->bar;
+            echo $this->request->getParam('bar');
         }
     }
-
-####Get it from some other (wrapper) source
-
-    $bar = $this->request->getParam('bar');
+    
+    $request = new Request ();
+    $foo = new Foo ($request)
