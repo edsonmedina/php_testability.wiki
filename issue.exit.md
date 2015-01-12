@@ -24,7 +24,7 @@ Use conditionals instead. If the conditions are not met, nothing happens and the
 
      throw new Exception ('Fatal error');
 
-####If you *really* need to use exit()
+####If you *really* need to use exit() (ie: for a CLI script return value)
 
 Write a wrapper method.
 
@@ -47,3 +47,4 @@ Write a wrapper method.
         }
     }
 
+While this sounds silly, it allows you to unit test `->bar()` with a fake `->exitApp()` method, without breaking the execution.
