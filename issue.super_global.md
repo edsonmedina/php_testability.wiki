@@ -13,7 +13,7 @@
 
 ##Possible refactorings
 
-While you'll still need to access it's value somewhere, you should ideally encapsulate it in a class (thus having just one single place with direct access) instead of having several accesses spread throughout the code.
+While you'll still need to access its value somewhere, you should ideally encapsulate it in a class (thus having just one single place with direct access) instead of having several accesses spread throughout the code.
 
 ####Write a wrapper class
 
