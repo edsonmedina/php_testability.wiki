@@ -1,4 +1,4 @@
-#Exit (or die)
+# Exit (or die)
 
     class foo
     {
@@ -10,21 +10,21 @@
         }
     }
 
-##Why is this a testing issue?
+## Why is this a testing issue?
 
 Pretty self-explanatory. If a method calls `exit()` or `die()` the execution stops immediately and the test doesn't run.
 
-##Possible refactorings
+## Possible refactorings
 
-####Don't use it
+#### Don't use it
 
 Use conditionals instead. If the conditions are not met, nothing happens and the script ends normally.
 
-####Use exceptions instead
+#### Use exceptions instead
 
      throw new Exception ('Fatal error');
 
-####If you *really* need to use exit() (ie: for a CLI script return value)
+#### If you *really* need to use exit() (ie: for a CLI script return value)
 
 Write a wrapper method.
 
