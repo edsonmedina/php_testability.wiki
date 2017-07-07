@@ -1,4 +1,4 @@
-#Global function call
+# Global function call
 
     class foo
     {
@@ -15,13 +15,13 @@
         // ...
     }
 
-##Why is this a testing issue?
+## Why is this a testing issue?
 
 Global function calls can't be replaced in run-time, so there's no way of testing the code in isolation.
 
-##Possible refactorings
+## Possible refactorings
 
-####Write the function as a method
+#### Write the function as a method
 
     class foo
     {
