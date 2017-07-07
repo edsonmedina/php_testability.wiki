@@ -1,4 +1,4 @@
-#New instances
+# New instances
 
     function blah () 
     {
@@ -6,23 +6,23 @@
         return $foo->bar();
     }
 
-##Why is this a testing issue?
+## Why is this a testing issue?
 
 * Instantiating a new object creates coupling (interdependence), blocking you from testing the caller code in isolation (without the callee)
 * Unit-tests should only test code units in isolation. Having external dependencies breaks that rule.
 
-##Possible refactorings
+## Possible refactorings
 
-###Dependency injection
+### Dependency injection
 
-####Argument injection
+#### Argument injection
 
     function blah ($foo) 
     {
         return $foo->bar();
     }
 
-####Constructor injection
+#### Constructor injection
 
     function __construct (Foo $foo) 
     {
